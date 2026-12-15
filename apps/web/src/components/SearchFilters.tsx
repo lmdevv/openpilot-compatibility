@@ -62,8 +62,8 @@ function upsertFeatureEntry(
   } else {
     map.set(feature, { feature, mode })
   }
-  return FEATURE_FILTER_OPTIONS.filter((f) => map.has(f)).map(
-    (f) => map.get(f)!
+  return FEATURE_FILTER_OPTIONS.filter((f) => map.has(f)).map((f) =>
+    map.get(f)!
   )
 }
 
